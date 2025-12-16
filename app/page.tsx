@@ -6,9 +6,10 @@ import ContactSection from '@/components/ui/contact-section';
 import React from 'react';
 import LightRays from '@/components/LightRays';
 
+
 export default function Home() {
   return (
-    <main className="relative flex min-h-screen flex-col bg-white text-slate-900">
+    <main className="relative flex min-h-screen flex-col bg-black text-slate-900">
       {/* Background Light Rays */}
       <div className="fixed inset-0 w-full h-full pointer-events-none z-0">
         <LightRays />
