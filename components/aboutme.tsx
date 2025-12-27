@@ -6,6 +6,7 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/com
 import { Code, LayoutGrid, Zap, TrendingUp, Cpu } from 'lucide-react';
 import PixelTransition from './PixelTransition';
 import ScrollStack, { ScrollStackItem } from './ScrollStack';
+import Image from 'next/image';
 
 // Tipe Data Skill
 interface Skill {
@@ -85,30 +86,33 @@ export default function AboutMe() {
           </div>
 
           {/* Kolom Kanan */}
-          <div className="w-full h-[330px] rounded-xl overflow-hidden shadow-lg">
-            <PixelTransition
-              firstContent={
-                <div className="w-full h-full">
-                  <img
-                    src="/profile.jpeg"
-                    alt="profile"
-                    className="w-full h-full object-cover rounded-xl"
-                  />
-                </div>
-              }
-              secondContent={
-                <div className="w-full h-full grid place-items-center bg-[#111]">
-                  <p className="font-black text-5xl text-white">Meow!</p>
-                </div>
-              }
-              gridSize={12}
-              pixelColor="#ffffff"
-              once={false}
-              animationStepDuration={0.4}
-              className="custom-pixel-card h-full"
+ <div className="w-full h-[330px] rounded-xl overflow-hidden shadow-lg">
+      <PixelTransition
+        firstContent={
+          <div className="relative w-full h-full">
+            <Image
+              src="/profile.jpeg"
+              alt="Profile Image"
+              fill
+              priority
+              className="object-cover rounded-xl"
+            />
+          </div>}
+          secondContent={
+          <div className="relative w-full h-full">
+            <Image
+              src="/project1.jpg"
+              alt="Profile Image 2"
+              fill
+              priority
+              className="object-cover rounded-xl"
             />
           </div>
-
+        }
+      
+        
+      />
+    </div>
         </div>
 
         {/* ScrollStack Section */}
