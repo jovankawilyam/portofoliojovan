@@ -5,7 +5,6 @@ import React from 'react';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { Code, LayoutGrid, Zap, TrendingUp, Cpu } from 'lucide-react';
 import PixelTransition from './PixelTransition';
-import ScrollStack, { ScrollStackItem } from './ScrollStack';
 import Image from 'next/image';
 
 // Tipe Data Skill
@@ -22,7 +21,7 @@ const skills: Skill[] = [
     icon: Code,
     title: 'Front-End Development',
     description: 'Membangun UI modern dengan Next.js, React, Tailwind, dan komponen interaktif.',
-    color: '#4F46E5',
+    color: '#000000',
   },
   {
     icon: Cpu,
@@ -52,13 +51,13 @@ const skills: Skill[] = [
 
 export default function AboutMe() {
   return (
-    <section id="about" className="py-20 px-4 md:px-8 bg-muted/20">
+    <section id="about" className="py-20 px-4 md:px-8">
       <div className="max-w-7xl mx-auto">
         
         {/* Judul */}
         <div className="text-center mb-12">
           <p className="text-lg font-semibold text-primary">TENTANG SAYA</p>
-          <h2 className="text-4xl md:text-5xl font-extrabold tracking-tight mt-2">
+          <h2 className="text-4xl md:text-5xl font-extrabold tracking-tight mt-2 text-white">
             Mengubah Ide Menjadi Pengalaman Digital
           </h2>
         </div>
@@ -67,19 +66,19 @@ export default function AboutMe() {
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-12 mb-16 items-start">
 
           {/* Kolom Kiri */}
-          <div className="lg:col-span-2 space-y-6 text-lg text-muted-foreground">
-            <p className="font-semibold text-xl text-foreground">
+          <div className="lg:col-span-2 space-y-6 text-lg text-slate-200">
+            <p className="font-semibold text-xl text-slate-100">
               Hi! I’m Jovanka Wilyam Muzaki, an active Information Systems student at Institut
               Bisnis dan Informatika Kesatuan (IBIK) Bogor. I’m passionate about exploring Data
               Science and Web Development, combining analytical thinking with creativity to build
               impactful digital solutions.
             </p>
-            <p>
+            <p className="text-slate-200">
               I have hands-on experience as a Front-End Developer and Data Analyst. I’m known for
               adaptability, leadership, and collaboration, proven through my role as Head of Human
               Resource Development Bureau in HMSI.
             </p>
-            <p>
+            <p className="text-slate-200">
               I love challenges — solving data-driven problems, designing smooth UI/UX, and building
               projects that empower communities.
             </p>
@@ -115,25 +114,9 @@ export default function AboutMe() {
     </div>
         </div>
 
-        {/* ScrollStack Section */}
-       <ScrollStack>
-  <ScrollStackItem>
-    <h2>Card 1</h2>
-    <p>This is the first card in the stack</p>
-  </ScrollStackItem>
-  <ScrollStackItem>
-    <h2>Card 2</h2>
-    <p>This is the second card in the stack</p>
-  </ScrollStackItem>
-  <ScrollStackItem>
-    <h2>Card 3</h2>
-    <p>This is the third card in the stack</p>
-  </ScrollStackItem>
-</ScrollStack>
-c
 
 
-
+        {/* Grid Keahlian */}
         {/* Grid Keahlian */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mt-12">
           {skills.map((skill, index) => (
@@ -143,10 +126,10 @@ c
             >
               <CardHeader className="flex flex-row items-center space-x-4 pb-2">
                 <skill.icon className="w-8 h-8 text-primary" />
-                <CardTitle className="text-xl font-bold">{skill.title}</CardTitle>
+                <CardTitle className="text-xl font-bold text-black">{skill.title}</CardTitle>
               </CardHeader>
               <CardContent>
-                <CardDescription className="text-base text-muted-foreground">
+                <CardDescription className="text-base text-black-300">
                   {skill.description}
                 </CardDescription>
               </CardContent>

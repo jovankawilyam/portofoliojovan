@@ -36,7 +36,7 @@ export default function HeroSection() {
             {/* Avatar container */}
             <div className="relative w-full h-full rounded-full bg-linear-to-br from-primary/30 to-primary/10 flex items-center justify-center border-2 border-primary/50 overflow-hidden shadow-2xl group-hover:shadow-primary/50 transition-shadow duration-300">
               <Image
-                src="/Logo.png"
+                src="/profile.jpeg"
                 alt="Profile photo"
                 width={128}
                 height={128}
@@ -48,12 +48,12 @@ export default function HeroSection() {
         </div>
         
         {/* Main Headline with staggered animation */}
-        <h1 className={`text-5xl md:text-7xl font-bold tracking-tight mb-6 bg-linear-to-r from-foreground via-primary to-foreground bg-clip-text text-white md:white text-transparent transform transition-all duration-1000 delay-100 ${isVisible ? 'scale-100 opacity-100' : 'scale-95 opacity-0'}`}>
-          Hi, I&apos;m <span className="text-white">Jovanka Wilyam</span>
+        <h1 className={`text-5xl md:text-7xl font-bold tracking-tight mb-6 text-white transform transition-all duration-1000 delay-100 ${isVisible ? 'scale-100 opacity-100' : 'scale-95 opacity-0'}`}>
+          Hi, I&apos;m <span className="text-primary">Jovanka Wilyam</span>
         </h1>
         
         {/* Subtitle with smooth fade */}
-        <p className={`text-lg md:text-xl text-muted-foreground mb-8 max-w-2xl mx-auto leading-relaxed transform transition-all duration-1000 delay-200 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-5'}`}>
+        <p className={`text-lg md:text-xl text-slate-200 mb-8 max-w-2xl mx-auto leading-relaxed transform transition-all duration-1000 delay-200 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-5'}`}>
           Passionate <span className="font-semibold text-white">Front-end Developer</span> crafting beautiful and performant web experiences with <span className="font-semibold text-white">React</span>, <span className="font-semibold text-white">Next.js</span>, and modern technologies
         </p>
         
@@ -75,7 +75,7 @@ export default function HeroSection() {
             size="lg" 
             className="gap-2 group border-primary/50 hover:border-primary hover:bg-primary/5 transition-all duration-300"
           >
-            <a href="/resume.pdf" download="Jovan_CV.pdf">
+            <a href="/Jovan_CV.pdf" download="Jovan_CV.pdf">
               <Download className="w-4 h-4 group-hover:scale-110 transition-transform duration-300" />
               Download CV
             </a>
