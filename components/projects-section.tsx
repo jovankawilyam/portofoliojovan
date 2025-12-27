@@ -37,8 +37,8 @@ const projects: Project[] = [
     featured: true
   },
   {
-    title: "Weather Dashboard",
-    description: "Beautiful weather dashboard with location-based forecasts and interactive charts.",
+    title: "Pendaftaran SYSFORNATION.",
+    description: "Seminar registration is the process by which participants register their identity in order to participate in the seminar.",
     technologies: ["Vue.js", "Chart.js", "Weather API", "Vite"],
     image: "pendaftaran.png",
     liveUrl: "https://example.com",
@@ -93,7 +93,7 @@ export default function ProjectsSection() {
               }`}
             >
               {/* Project Image */}
-              <div className="h-48 bg-linear-to-br from-primary/20 to-blue-500/20 flex items-center justify-center relative overflow-hidden group">
+              <div className="h-72 md:h-80 lg:h-100 bg-linear-to-br from-primary/20 to-blue-500/20 flex items-center justify-center relative overflow-hidden group">
                 {project.image && isVideo(project.image) ? (
                   <video
                     src={`/${project.image}`}
@@ -135,7 +135,7 @@ export default function ProjectsSection() {
                   )}
                 </div>
 
-                <CardDescription className="text-base text-slate-200">
+                <CardDescription className="text-base text-black-200">
                   {project.description}
                 </CardDescription>
               </CardHeader>
@@ -146,7 +146,7 @@ export default function ProjectsSection() {
                   {project.technologies.map((tech, techIndex) => (
                     <span 
                       key={techIndex}
-                      className="text-xs bg-primary/10 text-slate-200 px-2.5 py-1 rounded-md border border-primary/20 hover:border-primary/50 transition-colors duration-300 font-medium"
+                      className="text-xs bg-primary/10 text-black-200 px-2.5 py-1 rounded-md border border-primary/20 hover:border-primary/50 transition-colors duration-300 font-medium"
                     >
                       {tech}
                     </span>

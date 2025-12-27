@@ -14,7 +14,7 @@ export default function ContactSection() {
   };
 
   return (
-    <section id="contact" className="py-24 px-4 md:px-8 bg-gradient-to-tr from-background via-primary/5 to-secondary/5">
+   <section id="contact" className="py-24 px-4 md:px-8 bg-linear-to-tr from-background via-primary/5 to-secondary/5">
   <div className="max-w-7xl mx-auto site-container">
 
         <div className="text-center mb-16">
